@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/fonts/OFL.txt
+
+website:
+  title: "CIFAI — Civic Financial Analysis with AI"
+  description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berlin."
+
+format:
+  html:
+    # Skip Bootstrap and Quarto's default chrome; the site ships its own stylesheet.
+    minimal: true
+    css: styles.css
+    include-in-header: _includes/head.html
+    include-before-body: _includes/header.html
+    lang: en
+    # Keep heading ids on the headings instead of wrapping them in <section>.
+    section-divs: false

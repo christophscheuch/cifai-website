@@ -1,0 +1,64 @@
+---
+pagetitle: "CIFAI — Civic Financial Analysis with AI"
+description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berlin."
+---
+
+::: {#content}
+
+::: {.cover role="region" aria-label="CIFAI cover"}
+::: {.wrap .cover-inner}
+::: cover-grid
+# [CIFAI]{.initials} [**Civic Financial`<br>`{=html} Analysis with AI**.]{.fullname}
+
+![](assets/images/sculpture.png){.sculpture width="1160" height="1040" fig-alt=""}
+:::
+
+::: cover-foot
+[](#introduction){.scroll-link aria-label="Read the introduction"}
+:::
+:::
+:::
+
+::: wrap
+::: {#introduction .introduction aria-label="CIFAI introduction"}
+[CIFAI brings together projects at Humboldt-Universität zu Berlin in which students and faculty assess financial questions of public interest.]{.lead}
+
+::: reading
+The analysis is civic in three ways: it deals with questions that matter beyond financial markets, it relies on publicly available information, and its results are published for anyone to read and challenge.
+:::
+
+::: reading
+CIFAI currently works on two projects, [SovMoS](#sovmos) and [FiLaby](#filaby). Both make heavy use of AI, but if CIFAI sounds like sci-fi to you, think of the kind where the (suitably prepped) humans are still in charge. More on that [at the end of the page](#with-ai). First, the projects.
+:::
+:::
+
+::: projects
+::: {#sovmos .project}
+## [About]{.about} SovMoS. {#sovmos-title}
+
+::: reading
+In SovMoS, teams of students assess euro-area countries' access to the bond markets in which they cover their refinancing needs. The name is short for Sovereign Margin of Safety. Where market access is fragile, it can evaporate without any new fact about the country itself, and a country without access must cut spending or raise taxes at once. SovMoS estimates a country's distance from this fragile zone, in percentage points of GDP and in years of budgetary effort. The first edition focuses on the euro crisis countries, where market access evaporated 15 years ago.
+:::
+:::
+
+::: {#filaby .project}
+## [About]{.about} FiLaby. {#filaby-title}
+
+::: reading
+In FiLaby, teams of students assess how multinational groups finance their companies. Does the "Fi" stand for financial or fiscal? Both: a loan or deposit between companies controlled by the same parent is a financial matter for their shareholders and, across borders, a fiscal one, since the interest is tax-deductible in one country and taxable in another. "Laby" is for labyrinth, and ours forks right at the "Fi". We take both paths. The first edition focuses on listed companies that belong to multinational groups: the best-lit entrances to the groups, since these companies publish their own accounts.
+:::
+:::
+:::
+:::
+
+::: {#with-ai .method}
+::: {.wrap .method-grid}
+## [Workflows]{.about} With AI.
+
+::: reading
+Both projects use large language models (LLMs) to work through more text than any team of students could read, from company reports to IMF assessments. Developing suitable workflows is another task at the heart of CIFAI. The goal is to keep humans in charge. The LLMs deliver arguments, never verdicts, and draw them from a curated, properly licensed set of sources. Students weigh each argument, decide, and record their reasons. Every result traces back to a human decision -- and to students who **can** answer for it.
+:::
+:::
+:::
+
+:::

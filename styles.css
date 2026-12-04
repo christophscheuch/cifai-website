@@ -1,0 +1,119 @@
+/* Space Grotesk is licensed under the SIL Open Font License 1.1: see assets/fonts/OFL.txt. */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --heading: #fff;
+  --text: #e4dfea;
+  --rule: rgb(236 219 255 / 25%);
+  --gradient: linear-gradient(90deg, #030205 2%, #140b23 47%, #512582 100%);
+  --gutter: clamp(1.25rem, 3.8vw, 3.5rem);
+  --width: 90rem;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  color: var(--heading);
+  background: #08050d;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+body { background: var(--gradient); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.wrap { max-width: var(--width); margin-inline: auto; padding-inline: var(--gutter); }
+::selection { color: #fff; background: #414141; }
+
+/* Keep the fixed navigation legible while the page scrolls beneath it. */
+.masthead {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 4;
+  color: white;
+  background: var(--gradient);
+  border-bottom: 1px solid var(--rule);
+}
+nav { min-height: 4.25rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; }
+nav a { text-decoration: none; }
+.wordmark { font-weight: 700; font-size: 1.3rem; letter-spacing: -.075em; }
+.links { display: flex; align-items: center; gap: clamp(.85rem, 3vw, 2.75rem); }
+.links a { padding-block: .75rem; font-size: .875rem; font-weight: 500; letter-spacing: .025em; }
+.links a:hover, .links a:focus-visible { text-decoration: underline; text-underline-offset: .35em; }
+.skip { position: fixed; z-index: 6; left: 1rem; top: -6rem; padding: 1rem; background: white; color: black; }
+.skip:focus { top: .65rem; }
+
+.cover-inner {
+  min-height: 100svh;
+  padding-top: 6.5rem;
+  padding-bottom: 1.7rem;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1rem, 3.5vw, 4rem);
+  padding-block: clamp(3rem, 7vh, 7rem);
+}
+h1 { font-weight: 500; }
+.initials { display: block; font-size: clamp(5.5rem, 15.9vw, 14.5rem); font-weight: 700; letter-spacing: -.087em; line-height: .8; }
+.fullname { display: block; margin-top: clamp(1.75rem, 3.8vh, 2.75rem); font-size: clamp(2.5rem, 4.1vw, 4rem); line-height: 1.02; letter-spacing: -.06em; }
+.fullname strong { font-weight: 600; }
+.sculpture {
+  display: block; width: 100%; height: auto; max-height: 68svh; object-fit: contain;
+  mix-blend-mode: screen; filter: contrast(1.12);
+}
+.cover-foot { display: flex; align-items: center; gap: 1.25rem; }
+.cover-foot::before { content: ""; height: 1px; background: var(--rule); flex: 1; }
+.scroll-link {
+  display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+  border: 1px solid #656565; border-radius: 50%; text-decoration: none;
+}
+.scroll-link::after { content: ""; width: .56rem; height: .56rem; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+.scroll-link:hover { color: #08050d; background: white; }
+
+/* Preserve reading order when the two project columns stack on a phone. */
+.introduction {
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.4vw, 2rem); padding-block: clamp(4rem, 9vw, 8rem);
+  border-bottom: 1px solid var(--rule);
+}
+.lead { display: block; font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-weight: 500; line-height: 1.16; letter-spacing: -.045em; color: var(--heading); }
+.reading { color: var(--text); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.57; }
+.reading a { text-decoration-color: #9c9c9c; text-underline-offset: .15em; }
+.reading a:hover { color: var(--heading); text-decoration-color: var(--heading); }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: clamp(3.5rem, 6vw, 6rem); }
+.project { padding-right: clamp(2.5rem, 5vw, 5rem); }
+.project + .project { border-left: 1px solid var(--rule); padding: 0 0 0 clamp(2.5rem, 5vw, 5rem); }
+.project h2, .method h2 { font-size: clamp(2.9rem, 5vw, 5rem); line-height: 1.04; letter-spacing: -.07em; font-weight: 600; }
+.project h2 { margin-bottom: 1.6rem; }
+.about { display: block; margin-bottom: .85rem; font-size: 1rem; font-weight: 500; letter-spacing: .02em; }
+.method { border-top: 1px solid var(--rule); }
+.method-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(4rem, 9vw, 8rem); }
+.method .reading { color: #d6d6d6; max-width: 39em; }
+
+/* Pandoc wraps the cover image and scroll link in paragraphs. */
+.cover-grid > p, .cover-foot > p { margin: 0; }
+
+@media (max-width: 46rem) {
+  nav { min-height: 3.625rem; }
+  .cover-inner { padding-top: 5rem; padding-bottom: 1rem; }
+  .cover-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2.5rem 1.25rem; }
+  .initials { font-size: clamp(6.6rem, 22.5vw, 10.4rem); }
+  .fullname { font-size: clamp(2.25rem, 7.6vw, 3.65rem); }
+  .sculpture { width: min(85%, 24rem); max-height: 37svh; margin-left: auto; }
+  .projects, .method-grid { grid-template-columns: 1fr; }
+  .projects { padding-block: 0; }
+  .project, .project + .project { padding: 3.5rem 0; border-left: 0; }
+  .project + .project { border-top: 1px solid var(--rule); }
+  .method-grid { gap: 1.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+}
