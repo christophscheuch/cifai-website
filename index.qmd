@@ -10,7 +10,7 @@ description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berli
 ::: cover-grid
 # [CIFAI]{.initials} [**Civic Financial`<br>`{=html} Analysis with AI**.]{.fullname}
 
-![](assets/images/sculpture.png){.sculpture width="1160" height="1040" fig-alt=""}
+![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
 :::
 
 ::: cover-foot
@@ -39,6 +39,10 @@ CIFAI currently works on two projects, [SovMoS](#sovmos) and [FiLaby](#filaby). 
 ::: reading
 In SovMoS, teams of students assess euro-area countries' access to the bond markets in which they cover their refinancing needs. The name is short for Sovereign Margin of Safety. Where market access is fragile, it can evaporate without any new fact about the country itself, and a country without access must cut spending or raise taxes at once. SovMoS estimates a country's distance from this fragile zone, in percentage points of GDP and in years of budgetary effort. The first edition focuses on the euro crisis countries, where market access evaporated 15 years ago.
 :::
+
+::: reading
+[Learn more about SovMoS](sovmos.qmd){.read-more}
+:::
 :::
 
 ::: {#filaby .project}
@@ -46,6 +50,10 @@ In SovMoS, teams of students assess euro-area countries' access to the bond mark
 
 ::: reading
 In FiLaby, teams of students assess how multinational groups finance their companies. Does the "Fi" stand for financial or fiscal? Both: a loan or deposit between companies controlled by the same parent is a financial matter for their shareholders and, across borders, a fiscal one, since the interest is tax-deductible in one country and taxable in another. "Laby" is for labyrinth, and ours forks right at the "Fi". We take both paths. The first edition focuses on listed companies that belong to multinational groups: the best-lit entrances to the groups, since these companies publish their own accounts.
+:::
+
+::: reading
+[Learn more about FiLaby](filaby.qmd){.read-more}
 :::
 :::
 :::

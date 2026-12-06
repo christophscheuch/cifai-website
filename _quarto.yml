@@ -7,6 +7,16 @@ project:
 website:
   title: "CIFAI — Civic Financial Analysis with AI"
   description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berlin."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: sovmos.qmd
+        text: SovMoS
+      - href: filaby.qmd
+        text: FiLaby
+      - href: team.qmd
+        text: Team
 
 format:
   html:

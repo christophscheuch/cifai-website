@@ -1,0 +1,59 @@
+---
+title: "FiLaby — Financial Labyrinth"
+description: "Assessing how multinational groups finance their companies in the FiLaby project."
+---
+
+::: {#content}
+
+::: {.cover role="region" aria-label="FiLaby cover"}
+::: {.wrap .cover-inner}
+::: cover-grid
+# [FiLaby]{.initials} [**Financial`<br>`{=html} Labyrinth**.]{.fullname}
+
+![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+:::
+
+::: cover-foot
+[Back to home](index.qmd){.back-link}
+:::
+:::
+:::
+
+::: wrap
+::: {#introduction .introduction aria-label="FiLaby introduction"}
+[FiLaby assesses how multinational groups finance their companies.]{.lead}
+
+::: reading
+In FiLaby, teams of students assess how multinational groups finance their companies. Does the "Fi" stand for financial or fiscal? Both: a loan or deposit between companies controlled by the same parent is a financial matter for their shareholders and, across borders, a fiscal one, since the interest is tax-deductible in one country and taxable in another.
+:::
+
+::: reading
+"Laby" is for labyrinth, and ours forks right at the "Fi". We take both paths. The first edition focuses on listed companies that belong to multinational groups: the best-lit entrances to the groups, since these companies publish their own accounts.
+:::
+:::
+
+::: {#methodology .method}
+::: {.wrap .method-grid}
+## [Methodology]{.about} With AI.
+
+::: reading
+FiLaby uses large language models (LLMs) to work through more text than any team of students could read, from company reports to IMF assessments. Developing suitable workflows is another task at the heart of CIFAI. The goal is to keep humans in charge.
+:::
+
+::: reading
+The LLMs deliver arguments, never verdicts, and draw them from a curated, properly licensed set of sources. Students weigh each argument, decide, and record their reasons. Every result traces back to a human decision -- and to students who can answer for it.
+:::
+:::
+:::
+
+::: {#results .results}
+::: {.wrap}
+## Results
+
+::: reading
+Detailed findings and reports from the FiLaby project will be published here as they become available.
+:::
+:::
+:::
+:::
+:::

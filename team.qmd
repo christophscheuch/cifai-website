@@ -1,0 +1,51 @@
+---
+title: "Team — CIFAI"
+description: "Meet the CIFAI team at Humboldt-Universität zu Berlin."
+---
+
+::: {#content}
+
+::: {.cover role="region" aria-label="Team cover"}
+::: {.wrap .cover-inner}
+::: cover-grid
+# [**Team**]{.fullname}
+
+![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+:::
+
+::: cover-foot
+[Back to home](index.qmd){.back-link}
+:::
+:::
+:::
+
+::: wrap
+::: {#introduction .introduction aria-label="Team introduction"}
+[The CIFAI team brings together students and faculty at Humboldt-Universität zu Berlin.]{.lead}
+
+::: reading
+CIFAI is a collaborative initiative involving students and faculty members who work together on projects that assess financial questions of public interest.
+:::
+:::
+
+::: {#members .members}
+::: {.wrap}
+## Team Members
+
+::: reading
+Team member profiles and biographies will be listed here.
+:::
+:::
+:::
+
+::: {#collaborators .collaborators}
+::: {.wrap}
+## Collaborators
+
+::: reading
+External collaborators and partners will be listed here.
+:::
+:::
+:::
+:::
+:::
