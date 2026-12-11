@@ -3,6 +3,9 @@ project:
   output-dir: _site
   resources:
     - assets/fonts/OFL.txt
+    # The SovMoS dashboard is a finished HTML page, copied in by the
+    # cifiai-sovereign-debt repo (dashboard/publish.py); Quarto does not render it.
+    - sovmos/dashboard/index.html
 
 website:
   title: "CIFAI — Civic Financial Analysis with AI"
