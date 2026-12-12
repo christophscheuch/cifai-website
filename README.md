@@ -19,3 +19,7 @@ quarto preview
 
 Pushing to `main` runs `.github/workflows/publish.yml`, which renders the site and deploys `_site/` to GitHub Pages.
 In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
+## License
+
+Copyright (c) 2026 Alex Stomper. All rights reserved, except for material used under its own license (the CC BY 4.0 sources of the SovMoS wiki and the Space Grotesk font). See `LICENSE`.
