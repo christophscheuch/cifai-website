@@ -1,0 +1,49 @@
+---
+title: "Fiscal Policy Assessment"
+summary: "The European Commission publishes the Fiscal Policy Assessment as an autumn Communication. It assesses Member States’ fiscal policies and the status of excessive deficit procedures. The document type includes …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Document Types](index.qmd)]{.wiki-trail}
+
+## Overview
+
+The [European Commission](../institutions/european-commission.qmd) publishes the Fiscal Policy Assessment as an autumn Communication. It assesses Member States’ fiscal policies and the status of excessive deficit procedures. The document type includes statistical tables with key macroeconomic and fiscal figures. This card currently draws on two documents published in November 2026.
+
+## Use in SovMoS
+
+This document type informs [Backstop field 1 - fiscal framework](../parameters/backstop-field-1-fiscal-framework.qmd) by assessing compliance with net expenditure paths and the status of excessive deficit procedures. It provides alternative values for the [Planned primary surplus](../parameters/planned-primary-surplus.qmd) and the [General-government deficit](../parameters/general-government-deficit.qmd) based on the Commission's forecasts.
+
+## License and Attribution
+
+Reuse is allowed for any purpose if the source is credited and changes are indicated (Commission Decision 2011/833/EU on the reuse of Commission documents). Credit: © European Union, 2026, with a link to the document. Third-party content inside a document is not covered.
+
+## Methods
+
+- The document uses the Commission Autumn 2026 Forecast to project general government balances and real GDP growth. [Fiscal Policy Assessment, November 2026, p. 17](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf#page=17 "Assessment of Member States&#x27; fiscal policies and prospects for the euro area and the EU as a whole for 2026 and 2027, COM(2026) 1050"){.source}
+- Compliance is assessed based on net expenditure growth relative to ceilings recommended by the [Council of the EU](../institutions/council-of-the-eu.qmd). Flexibility under the National Escape Clause for defence and energy security is taken into account. [Fiscal Policy Assessment, November 2026, p. 10](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf#page=10 "Assessment of Member States&#x27; fiscal policies and prospects for the euro area and the EU as a whole for 2026 and 2027, COM(2026) 1050"){.source}
+- The primary balance is calculated as the general government balance plus interest expenditure. [Fiscal Policy Assessment (statistical tables), November 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=2 "Fiscal statistical tables accompanying COM(2026) 1050, SWD(2026) 1050"){.source}
+- The document reports general government gross debt as a percentage of GDP. [Fiscal Policy Assessment (statistical tables), November 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=2 "Fiscal statistical tables accompanying COM(2026) 1050, SWD(2026) 1050"){.source}
+
+## Documents
+
+::: {.table-scroll}
+
+| Document | Country | Publication Date | Main Topics |
+| --- | --- | --- | --- |
+| [Fiscal Policy Assessment, November 2026](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf "Assessment of Member States&#x27; fiscal policies and prospects for the euro area and the EU as a whole for 2026 and 2027, COM(2026) 1050"){.source} | [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-11-24 | Fiscal stance, excessive deficit procedure, net expenditure compliance |
+| [Fiscal Policy Assessment (statistical tables), November 2026](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf "Fiscal statistical tables accompanying COM(2026) 1050, SWD(2026) 1050"){.source} | [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-11-24 | Macroeconomic forecasts, fiscal balances, debt ratios, primary surplus |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

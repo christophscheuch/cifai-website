@@ -1,0 +1,52 @@
+---
+title: "Excessive Deficit Procedure Document"
+summary: "The European Commission and the Council of the EU issue these documents under Article 126 of the Treaty on the Functioning of the European Union. They report on the existence of an excessive deficit, propose corrective …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Document Types](index.qmd)]{.wiki-trail}
+
+## Overview
+
+The [European Commission](../institutions/european-commission.qmd) and the [Council of the EU](../institutions/council-of-the-eu.qmd) issue these documents under Article 126 of the Treaty on the Functioning of the European Union. They report on the existence of an excessive deficit, propose corrective paths, and recommend the end of the procedure. The card currently draws on five documents covering [Austria](../countries/austria.qmd) and [Italy](../countries/italy.qmd).
+
+## Use in SovMoS
+
+These documents inform [Backstop field 1 - fiscal framework](../parameters/backstop-field-1-fiscal-framework.qmd). They provide the legal basis for the excessive deficit procedure, including the decision on the existence of an excessive deficit, the corrective net expenditure path, and the deadline for effective action.
+
+## License and Attribution
+
+Reuse is allowed for any purpose if the source is credited and changes are indicated (Commission Decision 2011/833/EU on the reuse of Commission documents). Credit: © European Union, &lt;year&gt;, with a link to the document. Third-party content inside a document is not covered. Council acts are reused on the same terms as other EU legal acts.
+
+## Methods
+
+- The assessment of the deficit criterion considers the actual general government deficit for the previous year and the planned deficit for the current year. The Commission examines whether the deficit ratio has declined substantially and continuously, and comes close to the reference value. It also examines whether the deficit in excess over the reference value is exceptional and temporary. [Excessive Deficit Procedure Austria (Commission report, Art. 126(3)), June 2025, p. 2](https://economy-finance.ec.europa.eu/document/download/902a2505-edb3-4c0a-8200-e0b1ec567c04_en#page=2 "Commission report under Article 126(3) TFEU, COM(2025) 615 (covers Austria)"){.source}
+- The Commission uses the European Commission Spring 2025 Forecast and the medium-term government debt projection framework to project the deficit and debt paths. The corrective net expenditure path is based on maximum growth rates for net expenditure, consistent with a minimum annual structural adjustment of at least 0.5% of GDP as a benchmark for years when the deficit exceeds the reference value. [Excessive Deficit Procedure Austria (Commission recommendation, Art. 126(7)), June 2025, p. 2-4](https://economy-finance.ec.europa.eu/document/download/22fbb1f7-1aa7-4811-906b-c0ec87c4f2c9_en?filename=126%287%29_councile_recommendation_AT_en.pdf#page=2 "Commission recommendation for a Council recommendation to end the excessive deficit in Austria, Article 126(7)"){.source}
+- The document uses the [European Commission](../institutions/european-commission.qmd) Autumn 2024 Forecast and the medium-term government debt projection framework to project the deficit and debt paths under the corrective net expenditure path. [Excessive Deficit Procedure Italy (Council recommendation, Art. 126(7)), January 2025, p. 6](https://economy-finance.ec.europa.eu/document/download/b14462ba-d50b-4360-b538-086ce2360b17_en?filename=ecofin_5035_it.pdf#page=6 "Council recommendation with a view to bringing an end to the excessive deficit in Italy, Article 126(7)"){.source}
+- The [European Commission](../institutions/european-commission.qmd) uses the Autumn 2024 Forecast and the corrective net expenditure path to project the deficit. The net expenditure path is the sole operational reference for monitoring compliance. [Excessive Deficit Procedure Italy (Commission recommendation, Art. 126(7)), November 2024, p. 4](https://economy-finance.ec.europa.eu/document/download/c63c05b3-9f33-4315-bfed-7bd48e5248a2_en?filename=COM_2024_954_Italy.pdf#page=4 "Commission recommendation for a Council recommendation to end the excessive deficit in Italy, COM(2024) 954"){.source}
+
+## Documents
+
+::: {.table-scroll}
+
+| Document | Country | Publication Date | Main Topics |
+| --- | --- | --- | --- |
+| [Excessive Deficit Procedure Italy (Commission recommendation, Art. 126(7)), November 2024](https://economy-finance.ec.europa.eu/document/download/c63c05b3-9f33-4315-bfed-7bd48e5248a2_en?filename=COM_2024_954_Italy.pdf "Commission recommendation for a Council recommendation to end the excessive deficit in Italy, COM(2024) 954"){.source} | [Italy](../countries/italy.qmd) | 2024-11-26 | Recommendation for a Council Recommendation to end excessive deficit; corrective net expenditure path; deadline for effective action. |
+| [Excessive Deficit Procedure Italy (Council recommendation, Art. 126(7)), January 2025](https://economy-finance.ec.europa.eu/document/download/b14462ba-d50b-4360-b538-086ce2360b17_en?filename=ecofin_5035_it.pdf "Council recommendation with a view to bringing an end to the excessive deficit in Italy, Article 126(7)"){.source} | [Italy](../countries/italy.qmd) | 2025-01-21 | Council Recommendation to end excessive deficit; corrective net expenditure path; deadline for effective action. |
+| [Excessive Deficit Procedure Austria (Commission report, Art. 126(3)), June 2025](https://economy-finance.ec.europa.eu/document/download/902a2505-edb3-4c0a-8200-e0b1ec567c04_en "Commission report under Article 126(3) TFEU, COM(2025) 615 (covers Austria)"){.source} | [Austria](../countries/austria.qmd) | 2025-06-04 | Report under Article 126(3) TFEU; assessment of deficit criterion; proposal to open excessive deficit procedure. |
+| [Excessive Deficit Procedure Austria (Commission opinion, Art. 126(5)), June 2025](https://economy-finance.ec.europa.eu/document/download/2c90e28b-ad96-49c1-9266-8551057fbe4a_en?filename=126%285%29_Commission_opinion_AT_en.pdf "Commission opinion on the existence of an excessive deficit in Austria, Article 126(5)"){.source} | [Austria](../countries/austria.qmd) | 2025-06-23 | Commission Opinion on the existence of an excessive deficit; non-compliance with deficit criterion. |
+| [Excessive Deficit Procedure Austria (Commission recommendation, Art. 126(7)), June 2025](https://economy-finance.ec.europa.eu/document/download/22fbb1f7-1aa7-4811-906b-c0ec87c4f2c9_en?filename=126%287%29_councile_recommendation_AT_en.pdf "Commission recommendation for a Council recommendation to end the excessive deficit in Austria, Article 126(7)"){.source} | [Austria](../countries/austria.qmd) | 2025-06-23 | Recommendation for a Council Recommendation to end excessive deficit; corrective net expenditure path; deadline for effective action. |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

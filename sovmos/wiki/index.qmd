@@ -1,0 +1,38 @@
+---
+title: "Wiki"
+description: "Machine-generated country assessments and evidence for the SovMoS workbook."
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS](../../sovmos.qmd)]{.wiki-trail}
+
+The wiki collects evidence from official surveillance reports, forecasts, and economic surveys for the parameters of the SovMoS workbook. For each course country it offers an assessment as a country team would write it: for every parameter, how the default is calculated (Scheuch and Stomper 2026), whether the reports warrant a departure, and the value it stands behind, with a link to the document and page. Check every citation before you rely on it.
+
+## [Countries](countries/index.qmd)
+
+One assessment per course country, as a country team would write it: the workbook values, and for each parameter its default, whether the reports warrant a departure, and the value the assessment stands behind, by assessment area (Economic, Fiscal, Debt, Institutions).
+
+[[Austria](countries/austria.qmd) · [Cyprus](countries/cyprus.qmd) · [Greece](countries/greece.qmd) · [Ireland](countries/ireland.qmd) · [Italy](countries/italy.qmd) · [Portugal](countries/portugal.qmd) · [Spain](countries/spain.qmd)]{.wiki-links}
+
+## [Parameters](parameters/index.qmd)
+
+The parameters of the SovMoS workbook: their definition and default in SovMoS, the checks before the choice, how the source documents estimate them, and an overview across countries.
+
+[[Mean log real growth](parameters/mean-log-real-growth.qmd) · [Volatility of log nominal growth](parameters/volatility-of-log-nominal-growth.qmd) · [Domestic inflation](parameters/domestic-inflation.qmd) · [Projected nominal growth to the target year](parameters/projected-nominal-growth-to-the-target-year.qmd) · [Backstop field 2 - macroeconomic imbalances](parameters/backstop-field-2-macroeconomic-imbalances.qmd) · [Maximum primary surplus](parameters/maximum-primary-surplus.qmd) · [Planned primary surplus](parameters/planned-primary-surplus.qmd) · [General-government deficit](parameters/general-government-deficit.qmd) · [Backstop field 1 - fiscal framework](parameters/backstop-field-1-fiscal-framework.qmd) · [Debt due within one year](parameters/debt-due-within-one-year.qmd) · [Refinancing need](parameters/refinancing-need.qmd) · [Backstop field 3 - fiscal sustainability](parameters/backstop-field-3-fiscal-sustainability.qmd) · [Haircut in default](parameters/haircut-in-default.qmd) · [Captive stock](parameters/captive-stock.qmd) · [Backstop field 4 - sound policies](parameters/backstop-field-4-sound-policies.qmd)]{.wiki-links}
+
+## [Document Types](document-types/index.qmd)
+
+The types of source documents in the wiki: their use in SovMoS, license and attribution, methods, and the documents included.
+
+[[Alert Mechanism Report](document-types/alert-mechanism-report.qmd) · [Country Report](document-types/country-report.qmd) · [Country-Specific Recommendations](document-types/country-specific-recommendations.qmd) · [Debt Sustainability Monitor](document-types/debt-sustainability-monitor.qmd) · [Draft Budgetary Plan Opinion](document-types/draft-budgetary-plan-opinion.qmd) · [Economic Forecast](document-types/economic-forecast.qmd) · [Economic Survey](document-types/economic-survey.qmd) · [Excessive Deficit Procedure Document](document-types/excessive-deficit-procedure-document.qmd) · [Fiscal Policy Assessment](document-types/fiscal-policy-assessment.qmd) · [Fiscal-Structural Plan Assessment](document-types/fiscal-structural-plan-assessment.qmd) · [Post-Programme Surveillance Report](document-types/post-programme-surveillance-report.qmd) · [Recovery Plan Payment Assessment](document-types/recovery-plan-payment-assessment.qmd) · [SovMoS Defaults](document-types/sovmos-defaults.qmd)]{.wiki-links}
+
+## [Institutions](institutions/index.qmd)
+
+The institutions that appear in the source documents: their role in SovMoS and what the sources say about them by country.
+
+[[Council of the EU](institutions/council-of-the-eu.qmd) · [Eurogroup](institutions/eurogroup.qmd) · [European Central Bank](institutions/european-central-bank.qmd) · [European Commission](institutions/european-commission.qmd) · [European Fiscal Board](institutions/european-fiscal-board.qmd) · [European Investment Bank](institutions/european-investment-bank.qmd) · [European Stability Mechanism](institutions/european-stability-mechanism.qmd) · [Eurostat](institutions/eurostat.qmd) · [International Monetary Fund](institutions/international-monetary-fund.qmd) · [OECD](institutions/oecd.qmd) · [World Bank](institutions/world-bank.qmd)]{.wiki-links}
+
+:::
+:::

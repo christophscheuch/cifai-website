@@ -1,0 +1,50 @@
+---
+title: "Economic Forecast"
+summary: "The European Commission publishes the Economic Forecast every spring and autumn. It provides macroeconomic projections for the European Union, euro area, and individual member states, including growth, inflation, and …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Document Types](index.qmd)]{.wiki-trail}
+
+## Overview
+
+The [European Commission](../institutions/european-commission.qmd) publishes the Economic Forecast every spring and autumn. It provides macroeconomic projections for the European Union, euro area, and individual member states, including growth, inflation, and public finances. This card draws on four documents covering the course countries: Austria, Cyprus, Greece, Ireland, Italy, Portugal, and Spain.
+
+## Use in SovMoS
+
+The Economic Forecast serves as the main alternative to the World Economic Outlook for setting key workbook parameters. It provides evidence for [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd), [General-government deficit](../parameters/general-government-deficit.qmd), and [Planned primary surplus](../parameters/planned-primary-surplus.qmd). It also informs [Maximum primary surplus](../parameters/maximum-primary-surplus.qmd), [Debt due within one year](../parameters/debt-due-within-one-year.qmd), and [Captive stock](../parameters/captive-stock.qmd). Additionally, it supports the assessment of backstop fields, including [Backstop field 1 - fiscal framework](../parameters/backstop-field-1-fiscal-framework.qmd), [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd), [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd), and [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd).
+
+## License and Attribution
+
+The documents are licensed under CC BY 4.0 by the European Commission. Reuse is allowed for any purpose if the source is credited and changes are indicated. Credit must be given as: © European Union, &lt;year&gt;, with a link to the document. Third-party content inside a document is not covered by this license.
+
+## Methods
+
+- The [European Commission](../institutions/european-commission.qmd) uses the Global Multi-country (GM) model to capture the joint adjustment of inflation, monetary policy, domestic demand, trade flows, and public finances. [Economic Forecast, May 2026, p. 54](https://economy-finance.ec.europa.eu/document/download/3360898c-cd40-46c0-b170-7adfcb993add_en?filename=ip341_en.pdf#page=54 "European Economic Forecast, Spring 2026, Institutional Paper 341"){.source}
+- Potential output is estimated using the Commonly Agreed Production Function Methodology (EUCAM), which combines capital stock, trend labor input, and total factor productivity. [Economic Forecast, November 2026, p. 82](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf#page=82 "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source}
+- Inflation forecasts are based on market-based inflation expectations and selling price expectations models, assuming energy price shocks pass through to non-energy components over the forecast horizon. [Economic Forecast, November 2026, p. 67](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf#page=67 "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source}
+- Public finance forecasts are made under a ‘no-policy-change’ assumption, extrapolating past revenue and expenditure trends and including fiscal measures adopted or credibly announced by the cut-off date. [Economic Forecast, November 2026, p. 86](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf#page=86 "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source}
+- Historical data for Member States are based on the European System of Accounts (ESA 2010). [Economic Forecast, November 2026, p. 241](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf#page=241 "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source}
+
+## Documents
+
+::: {.table-scroll}
+
+| Document | Country | Publication Date | Main Topics |
+| --- | --- | --- | --- |
+| [Economic Forecast, May 2026](https://economy-finance.ec.europa.eu/document/download/3360898c-cd40-46c0-b170-7adfcb993add_en?filename=ip341_en.pdf "European Economic Forecast, Spring 2026, Institutional Paper 341"){.source} | [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-05-21 | Growth, inflation, deficit, primary surplus, fiscal framework, sound policies |
+| [Economic Forecast, November 2026](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source} | [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-11-17 | Growth, inflation, deficit, primary surplus, debt, fiscal framework, macroeconomic imbalances, fiscal sustainability, sound policies |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

@@ -1,0 +1,63 @@
+---
+title: "Economic Survey"
+summary: "The Organisation for Economic Co-operation and Development (OECD) publishes Economic Surveys for its member countries approximately every two years. These reports provide comprehensive assessments of economic …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Document Types](index.qmd)]{.wiki-trail}
+
+## Overview
+
+The Organisation for Economic Co-operation and Development (OECD) publishes Economic Surveys for its member countries approximately every two years. These reports provide comprehensive assessments of economic performance, structural challenges, and policy recommendations. They cover growth prospects, competitiveness, fiscal policy, and specific sectoral issues such as housing, climate, and labor markets. This card currently draws on seven documents covering [Austria](../countries/austria.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), and [Spain](../countries/spain.qmd).
+
+## Use in SovMoS
+
+Economic Surveys provide evidence for multiple workbook parameters and backstop fields. They offer alternative projections for [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), [General-government deficit](../parameters/general-government-deficit.qmd), and [Planned primary surplus](../parameters/planned-primary-surplus.qmd). They inform assessments of [Backstop field 1 - fiscal framework](../parameters/backstop-field-1-fiscal-framework.qmd) regarding compliance with fiscal rules and [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd) concerning structural reforms. The reports also provide data on [Debt due within one year](../parameters/debt-due-within-one-year.qmd), including debt levels and maturity profiles, and insights into [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd) through long-term debt projections. Additionally, they may contain information on [Volatility of log nominal growth](../parameters/volatility-of-log-nominal-growth.qmd), [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd), [Maximum primary surplus](../parameters/maximum-primary-surplus.qmd), [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd), [Haircut in default](../parameters/haircut-in-default.qmd), and [Captive stock](../parameters/captive-stock.qmd).
+
+## License and Attribution
+
+OECD content published since 1 July 2024 is licensed under CC BY 4.0. Reuse and adaptation are allowed for any purpose. Cite as "OECD (&lt;year&gt;), &lt;Title&gt;, &lt;URL&gt;". An adaptation must not use the OECD logo, visual identity, or cover image, and must carry this disclaimer: "This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries."
+
+## Methods
+
+- The OECD uses Modified Domestic Demand (MDD) and Modified Gross National Income (GNI*) to capture underlying domestic economic dynamics, excluding volatile multinational components. [OECD Economic Survey Ireland, February 2025, p. 17](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/oecd-economic-surveys-ireland-2025_a6d6c982/9a368560-en.pdf#page=17 "OECD Economic Surveys: Ireland 2025"){.source}
+- Projections are based on the OECD Economic Outlook database. [OECD Economic Survey Greece, December 2024, p. 11](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=11 "OECD Economic Surveys: Greece 2024"){.source}
+- The OECD uses its Global Long-Term Model for simulations, assuming specific annual rises in real GDP and the GDP deflator from 2027 in the baseline scenario. [OECD Economic Survey Greece, December 2024, p. 35](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=35 "OECD Economic Surveys: Greece 2024"){.source}
+- Potential GDP growth is estimated using production function approaches, accounting for capital stock, labour input, and total factor productivity. [OECD Economic Survey Austria, March 2026, p. 27](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/03/oecd-economic-surveys-austria-2026_9fb53433/7cea027b-en.pdf#page=27 "OECD Economic Surveys: Austria 2026"){.source}
+- The underlying fiscal balance is adjusted for cyclical factors and one-off measures. [OECD Economic Survey Austria, March 2026, p. 27](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/03/oecd-economic-surveys-austria-2026_9fb53433/7cea027b-en.pdf#page=27 "OECD Economic Surveys: Austria 2026"){.source}
+- Data from Eurostat, the OECD Employment and Labour Market Statistics database, and national sources are used to assess labour market participation, skill mismatches, and income growth. [OECD Economic Survey Portugal, January 2026, p. 74-75, 111](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=74 "OECD Economic Surveys: Portugal 2026"){.source}
+- The OECD uses its Economic Outlook database for short-term projections and its Long-Term Model for medium-to-long-term scenarios. [OECD Economic Survey Italy, April 2026, p. 32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/oecd-economic-surveys-italy-2026_3fd3b6aa/539538b2-en.pdf#page=32 "OECD Economic Surveys: Italy 2026"){.source}
+- Debt projections are based on the OECD Economic Outlook database and OECD calculations. [OECD Economic Survey Italy, April 2026, p. 38](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/oecd-economic-surveys-italy-2026_3fd3b6aa/539538b2-en.pdf#page=38 "OECD Economic Surveys: Italy 2026"){.source}
+- The OECD uses its Economic Outlook database for projections. Potential GDP growth is estimated using historical relationships and structural factors. [OECD Economic Survey Portugal, January 2026, p. 26](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=26 "OECD Economic Surveys: Portugal 2026"){.source}
+- Inflation projections are based on the OECD Economic Outlook database, considering wage growth, import costs, and exchange rate effects. [OECD Economic Survey Portugal, January 2026, p. 11](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=11 "OECD Economic Surveys: Portugal 2026"){.source}
+- Fiscal projections are based on the OECD Economic Outlook database, incorporating planned tax cuts, public investment, and RRP spending. [OECD Economic Survey Portugal, January 2026, p. 11](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=11 "OECD Economic Surveys: Portugal 2026"){.source}
+- The OECD uses its Economic Outlook database for projections. Real GDP growth is measured in volume terms at 2020 prices. [OECD Economic Survey Spain, November 2025, p. 34](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/oecd-economic-surveys-spain-2025_cd5c7d04/abc5c435-en.pdf#page=34 "OECD Economic Surveys: Spain 2025"){.source}
+- The general government fiscal balance is reported as a percentage of GDP. The primary balance is also provided. [OECD Economic Survey Spain, November 2025, p. 12](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/oecd-economic-surveys-spain-2025_cd5c7d04/abc5c435-en.pdf#page=12 "OECD Economic Surveys: Spain 2025"){.source}
+- Gross government debt is reported using the Maastricht definition. [OECD Economic Survey Spain, November 2025, p. 12](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/oecd-economic-surveys-spain-2025_cd5c7d04/abc5c435-en.pdf#page=12 "OECD Economic Surveys: Spain 2025"){.source}
+
+## Documents
+
+::: {.table-scroll}
+
+| Document | Country | Publication Date | Main Topics |
+| --- | --- | --- | --- |
+| [OECD Economic Survey Greece, December 2024](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf "OECD Economic Surveys: Greece 2024"){.source} | [Greece](../countries/greece.qmd) | 2024-12-05 | Growth, debt sustainability, structural reforms, fiscal framework |
+| [OECD Economic Survey Ireland, February 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/oecd-economic-surveys-ireland-2025_a6d6c982/9a368560-en.pdf "OECD Economic Surveys: Ireland 2025"){.source} | [Ireland](../countries/ireland.qmd) | 2025-02-12 | Fiscal surveillance, housing policy, climate policy, growth volatility |
+| [OECD Economic Survey Portugal, January 2026](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf "OECD Economic Surveys: Portugal 2026"){.source} | [Portugal](../countries/portugal.qmd) | 2026-01-06 | Labour market, climate policy, housing market, structural reforms |
+| [OECD Economic Survey Spain, November 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/oecd-economic-surveys-spain-2025_cd5c7d04/abc5c435-en.pdf "OECD Economic Surveys: Spain 2025"){.source} | [Spain](../countries/spain.qmd) | 2025-11-26 | Growth, fiscal sustainability, structural reforms, macroeconomic imbalances |
+| [OECD Economic Survey Austria, March 2026](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/03/oecd-economic-surveys-austria-2026_9fb53433/7cea027b-en.pdf "OECD Economic Surveys: Austria 2026"){.source} | [Austria](../countries/austria.qmd) | 2026-03-19 | Fiscal surveillance, structural reforms, demographics, energy costs |
+| [OECD Economic Survey Italy, April 2026](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/oecd-economic-surveys-italy-2026_3fd3b6aa/539538b2-en.pdf "OECD Economic Surveys: Italy 2026"){.source} | [Italy](../countries/italy.qmd) | 2026-04-23 | Fiscal surveillance, debt sustainability, structural reforms, growth |
+
+:::
+
+## Sources and Licenses
+
+Contains material adapted from OECD Economic Surveys, © OECD, licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

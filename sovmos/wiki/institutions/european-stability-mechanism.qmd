@@ -1,0 +1,49 @@
+---
+title: "European Stability Mechanism"
+summary: "The European Stability Mechanism is the euro-area crisis lender. Its loans and those of its predecessor, the European Financial Stability Facility, have very long maturities. This structure bears on Debt due within one …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Institutions](index.qmd)]{.wiki-trail}
+
+## Role in SovMoS
+
+The [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) is the euro-area crisis lender. Its loans and those of its predecessor, the European Financial Stability Facility, have very long maturities. This structure bears on [Debt due within one year](../parameters/debt-due-within-one-year.qmd) and the [Haircut in default](../parameters/haircut-in-default.qmd).
+
+## Evidence by Country
+
+### Euro Area
+
+- The [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) is invited as an observer to the Debt Sustainability Analysis Working Group. [Debt Sustainability Monitor, February 2026, p. 118](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=118 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- The [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) is mentioned in the context of official lending and the debt of EU institutions. [Debt Sustainability Monitor, February 2026, p. 54](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=54 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+
+### [Cyprus](../countries/cyprus.qmd)
+
+- Cyprus has outstanding debt to the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd). The first loan repayment of EUR 350 million was made in December 2025. An amount of approximately EUR 1 billion is scheduled for repayment in May 2026. Annual repayments of approximately EUR 1 billion are planned for 2027 and 2028. [Post-Programme Surveillance, June 2026, p. 15](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=15 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- 34.1% of Cyprus's debt is based on a floating interest rate. This share is mostly made up of [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) loans. [Post-Programme Surveillance, June 2026, p. 14](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=14 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- Staff from the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) participated in the post-programme surveillance meetings on aspects related to its Early Warning System. [Post-Programme Surveillance, June 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=2 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+
+### [Greece](../countries/greece.qmd)
+
+- Greece owes EUR 59.8 billion to the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd). [Post-Programme Surveillance, June 2026, p. 10](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=10 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- The [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) noted Greece’s return to investment grade. [OECD Economic Survey Greece, December 2024, p. 21](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=21 "OECD Economic Surveys: Greece 2024"){.source}
+- Staff from the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) participated in the post-programme surveillance meetings on aspects related to its Early Warning System. [Post-Programme Surveillance, June 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=2 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+
+### [Portugal](../countries/portugal.qmd)
+
+- As of April 2026, the outstanding debt to the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) was EUR 19.8 billion. In the second half of 2026, repayments totalling EUR 4.2 billion are due to the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd). [Post-Programme Surveillance, June 2026, p. 18](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=18 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- Staff from the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd) participated in the post-programme surveillance meetings on aspects related to its Early Warning System. [Post-Programme Surveillance, June 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=2 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+Contains material adapted from OECD Economic Surveys, © OECD, licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

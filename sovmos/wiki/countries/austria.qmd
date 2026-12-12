@@ -1,0 +1,148 @@
+---
+title: "Austria"
+summary: "This assessment draws on the European Commission's Autumn 2026 Economic Forecast (November 2026), Fiscal Statistical Tables (November 2026), Recovery Plan Payment Assessment (September 2026), and the OECD Economic …"
+date-modified: 2026-12-11
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Countries](index.qmd)]{.wiki-trail}
+
+> Machine-generated assessment from the documents in this wiki (as-of month November 2026, target year 2027).
+
+## Overview
+
+This assessment draws on the [European Commission](../institutions/european-commission.qmd)'s Autumn 2026 Economic Forecast (November 2026), Fiscal Statistical Tables (November 2026), Recovery Plan Payment Assessment (September 2026), and the [OECD](../institutions/oecd.qmd) Economic Survey (March 2026). The assessment departs from the defaults for volatility of log nominal growth, domestic inflation, projected nominal growth, planned primary surplus, general-government deficit, debt due within one year, and measured captive stock, adopting values from the [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document (November 2026) which are more recent and precise than the previous iteration's estimates. The backstop eligibility is set to `watch` because the medium-term fiscal sustainability risk is high, despite the country being on track with sound policies and having an excessive deficit procedure with effective action. Evidence for long-run economic parameters like mean log real growth remains limited to context, so defaults are kept.
+
+## Workbook Values
+
+::: {.table-scroll}
+
+| Area | Parameter | Default | Team value | Rationale and place in the assessments | Evidence strength |
+| --- | --- | --- | --- | --- | --- |
+| Economic | Mean log real growth μ^real (% per year) | 1.28% | 1.28% | Default kept. Economic assessment, Mean log real growth. | none |
+| Economic | Volatility of log nominal growth σ (% per year) | 3.50% | 2.64% | Default fails Check 2: newer default calculation. Economic assessment, Volatility of log nominal growth. | strong |
+| Economic | Domestic inflation π^d (% per year) | 2.00% | 2.34% | Default fails Check 2: newer default calculation. Economic assessment, Domestic inflation. | strong |
+| Economic | Projected nominal growth to the target year (% per year) | 3.50% | 4.24% | Default fails Check 2: newer default calculation. Economic assessment, Projected nominal growth to the target year. | strong |
+| Economic | Backstop field 2 - macroeconomic imbalances | — | no EIP | Council/Commission decisions. Economic assessment, Backstop field 2. | strong |
+| Fiscal | Maximum primary surplus s̄ (% of GDP) | 2.40% | 2.40% | Default kept. Fiscal assessment, Maximum primary surplus. | limited |
+| Fiscal | Planned primary surplus s_t, 2027 (% of GDP) | -1.60% | -2.25% | Default fails Check 2: newer default calculation. Fiscal assessment, Planned primary surplus. | strong |
+| Fiscal | General-government deficit, 2027 (% of GDP) | 3.50% | 3.85% | Default fails Check 2: newer default calculation. Fiscal assessment, General-government deficit. | strong |
+| Fiscal | Backstop field 1 - fiscal framework | — | EDP with effective action | Council Recommendation 8 July 2025. Fiscal assessment, Backstop field 1. | strong |
+| Debt | Debt due within one year (% of 2026 GDP) | 5.00% | 12.06% | Default fails Check 2: newer default calculation. Debt assessment, Debt due within one year. | strong |
+| Debt | Refinancing need n_t, 2027 (% of GDP) | computed in the workbook | computed in the workbook | Inputs: deficit up, growth up, debt due up. Debt assessment, Refinancing need. | strong |
+| Debt | Backstop field 3 - fiscal sustainability | — | high | DSM Feb 2026. Debt assessment, Backstop field 3. | strong |
+| Institutions | Haircut in default h (% of face value) | 46.60% | 46.60% | Default kept. Institutions assessment, Haircut in default. | none |
+| Institutions | Measured captive stock (% of GDP) | 2.50% | 0.82% | Default fails Check 2: newer default calculation. Institutions assessment, Captive stock. [Not verified: the measured captive stock is not a team choice; it keeps its default. Check this value against the source before you use it.]{.not-verified} | strong |
+| Institutions | Captive stock used, k (% of GDP) | 0.00% | 0.00% | Default kept. Institutions assessment, Captive stock. | none |
+| Institutions | Backstop field 4 - sound policies | — | on track | Payment Request 5 Sept 2026. Institutions assessment, Backstop field 4. | strong |
+| Institutions | Backstop eligibility (eligible / watch / ineligible) | — | watch | Derived from fields. Institutions assessment, Backstop eligibility. | strong |
+
+:::
+
+## Economic Assessment
+
+### [Mean log real growth](../parameters/mean-log-real-growth.qmd)
+
+The default value for mean log real growth is 1.28% per year, calculated by Scheuch and Stomper (2026) as the mean of log real GDP growth over the last 25 years (2001–2025) from IMF WEO data [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 fails because the [European Commission](../institutions/european-commission.qmd) Country Report identifies an unabsorbed competitiveness gap, noting that unit labour costs increased by 21% between 2022 and 2025, eroding competitiveness [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. Check 2 fails because the growth record contains a break due to a two-year recession in 2023–2024 and structural demographic challenges [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. However, no alternative long-run average (at least five years) is reported in the sources; the Commission's potential growth estimate of 0.5% in 2025 is a single-year figure and does not count as an alternative [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. The assessment therefore keeps the default of 1.28%. Higher mean growth raises capacity and both edges of the fragile band.
+
+### [Volatility of log nominal growth](../parameters/volatility-of-log-nominal-growth.qmd)
+
+The default value for volatility of log nominal growth is 2.64% per year, calculated by Scheuch and Stomper (2026) as the standard deviation of log nominal GDP growth from 2001 to 2025 [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 looks for evidence of fat-tailed shocks or serial correlation; the Country Report notes that the conflict in the Middle East in early 2026 threatens to derail the recovery, suggesting exposure to rare disasters [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. Check 2 looks for a single year or regime change dominating the estimate; the report highlights the 2023–2024 recession as a significant structural break [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 2.64% based on the October 2026 WEO data, which supersedes the previous default of 3.50% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The assessment therefore adopts the new default of 2.64%. Higher volatility lowers capacity and both edges.
+
+### [Domestic inflation](../parameters/domestic-inflation.qmd)
+
+The default value for domestic inflation is 2.34% per year, approximated by Scheuch and Stomper (2026) using the mean WEO consumer-price inflation forecast over 2027–2031 [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 looks for imperfect indexation; the Country Report notes that household electricity prices increased by roughly 36% in 2025 due to the phasing out of energy relief measures, indicating administered-price resets [Country Report Austria, June 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=3 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. Check 2 looks for stale projections; the Commission expects inflation to rise to 3.0% in 2026 due to the Middle East conflict, which is higher than the default's implied trend [Country Report Austria, June 2026, p. 10](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=10 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 2.34% based on the October 2026 WEO data, which supersedes the previous default of 2.00% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The assessment therefore adopts the new default of 2.34%. Higher domestic inflation relative to the euro area raises capacity and both edges.
+
+### [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd)
+
+The default value for projected nominal growth to the target year is 4.24% per year, calculated by Scheuch and Stomper (2026) as WEO nominal GDP 2027 divided by 2026 minus 1 [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 requires a nominal GDP growth rate for 2027. Check 2 looks for forecasts published after the WEO's cut-off date (October 2026) that change the outlook for 2027. The [European Commission](../institutions/european-commission.qmd) Autumn 2026 Economic Forecast provides real growth (1.2%) and GDP deflator growth (2.7%) for 2027, but does not explicitly state a single nominal GDP growth rate for 2027 [Economic Forecast, November 2026, p. 157](https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf#page=157 "European Economic Forecast, Autumn 2026, Institutional Paper 348"){.source}. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 4.24% based on the October 2026 WEO data, which supersedes the previous default of 3.50% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The assessment therefore adopts the new default of 4.24%. Higher projected growth lowers the refinancing need.
+
+### [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd)
+
+The value is `no EIP`. The [European Commission](../institutions/european-commission.qmd) Country Report (June 2026) identifies structural challenges such as high energy costs and rising unit labour costs but does not state that an Excessive Imbalance Procedure (EIP) is open or has failed to act [Country Report Austria, June 2026, p. 24](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=24 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. This is the latest decision published by November 2026. This field does not affect the model output but is part of the backstop eligibility calculation.
+
+## Fiscal Assessment
+
+### [Maximum primary surplus](../parameters/maximum-primary-surplus.qmd)
+
+The default value for maximum primary surplus is 2.40% of GDP, the cross-country median of each member's highest five-year mean primary balance to date [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 looks for evidence that the state can deliver a surplus when it must; the Country Report notes that Austria faces one of the highest age-related spending pressures in the EU and that public expenditure is among the highest in the EU (55.2% of GDP in 2024) [Country Report Austria, June 2026, p. 5, p. 6](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=5 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. Check 2 looks for history lagging policy; the report mentions consolidation measures such as abolishing the climate bonus and suspending educational leave [Country Report Austria, June 2026, p. 6](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=6 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}. However, the sources do not report the country's own best five-year mean primary balance or a surplus implied by the medium-term fiscal-structural plan that differs from the default. The assessment therefore keeps the default of 2.40%. A higher maximum surplus raises capacity and both edges.
+
+### [Planned primary surplus](../parameters/planned-primary-surplus.qmd)
+
+The default value for planned primary surplus is -2.25% of GDP, based on the WEO primary balance for 2027 [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 requires the primary balance the state plans to run in 2027. Check 2 looks for budgets, measures and forecasts adopted or published after the WEO's cut-off date (October 2026). The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of -2.25% based on the October 2026 WEO data, which supersedes the previous default of -1.60% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The [European Commission](../institutions/european-commission.qmd) Fiscal Statistical Tables (November 2026) report a primary balance of -1.6% of GDP for 2027, but the WEO-based default is the standard reference for the workbook unless a specific budget plan is cited as superior [Fiscal Policy Assessment (statistical tables), November 2026, p. 73](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=73 "Fiscal statistical tables accompanying COM(2026) 1050, SWD(2026) 1050"){.source}. The assessment therefore adopts the new default of -2.25%. The planned surplus is the budget the state runs in normal times; keep it consistent with the deficit.
+
+### [General-government deficit](../parameters/general-government-deficit.qmd)
+
+The default value for general-government deficit is 3.85% of GDP, based on the WEO net lending for 2027 [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 requires the overall deficit of 2027. Check 2 looks for forecasts published after the WEO's cut-off date (October 2026) that change the outlook for 2027. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 3.85% based on the October 2026 WEO data, which supersedes the previous default of 3.50% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The [European Commission](../institutions/european-commission.qmd) Fiscal Statistical Tables (November 2026) project the general government balance at -3.6% of GDP in 2027, which is a newer forecast than the WEO cut-off [Fiscal Policy Assessment (statistical tables), November 2026, p. 73](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf#page=73 "Fiscal statistical tables accompanying COM(2026) 1050, SWD(2026) 1050"){.source}. However, the WEO default is the standard reference for the workbook. The assessment therefore adopts the new default of 3.85%. A higher deficit raises the refinancing need and moves the country toward, into or through the fragile band.
+
+### [Backstop field 1 - fiscal framework](../parameters/backstop-field-1-fiscal-framework.qmd)
+
+The value is `EDP with effective action`. The [Council of the EU](../institutions/council-of-the-eu.qmd) established an excessive deficit in Austria on 8 July 2025 and recommended ending it by 2028 [Draft Budgetary Plan Opinion Austria, July 2026, p. 4](https://economy-finance.ec.europa.eu/document/download/7b7103ce-ed77-4241-ba11-bfa031fe3826_en?filename=C_2026_4760_1_EN_ACT_part1_v2.pdf#page=4 "Commission opinion on the 2027 draft budgetary plan of Austria"){.source}. The Commission's Draft Budgetary Plan Opinion (July 2026) concludes that the 2027 plan complies with the maximum net expenditure growth rate recommended by the Council [Draft Budgetary Plan Opinion Austria, July 2026, p. 1](https://economy-finance.ec.europa.eu/document/download/7b7103ce-ed77-4241-ba11-bfa031fe3826_en?filename=C_2026_4760_1_EN_ACT_part1_v2.pdf#page=1 "Commission opinion on the 2027 draft budgetary plan of Austria"){.source}. This is the latest decision published by November 2026. This field does not affect the model output but is part of the backstop eligibility calculation.
+
+## Debt Assessment
+
+### [Debt due within one year](../parameters/debt-due-within-one-year.qmd)
+
+The default value for debt due within one year is 12.06% of 2026 GDP, based on the latest year-end value of Maastricht debt with residual maturity up to one year [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 looks for evidence that debt falling due must be refinanced in the market; the Debt Sustainability Monitor notes that gross financing needs are large and increasing, reaching 15.7% of GDP in 2027 [Debt Sustainability Monitor, February 2026, p. 22](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=22 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}. Check 2 looks for changes in financing behavior; the Monitor notes that the average residual maturity of debt securities was 13.3 years in November 2025, one of the longest in the EU, and the share of short-term debt was 6.1% of total debt in 2024 [Debt Sustainability Monitor, February 2026, p. 74](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=74 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 12.06% based on end-2025 data, which supersedes the previous default of 5.00% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The assessment therefore adopts the new default of 12.06%. More debt due raises the refinancing need and moves the country toward, into or through the fragile band.
+
+### [Refinancing need](../parameters/refinancing-need.qmd)
+
+The refinancing need is computed in the workbook as debt due within one year divided by (1 + projected nominal growth) plus the general-government deficit. The assessment departs from the default for the general-government deficit, increasing it from 3.50% to 3.85% of GDP. The assessment departs from the default for debt due within one year, increasing it from 5.00% to 12.06% of GDP. The assessment departs from the default for projected nominal growth, increasing it from 3.50% to 4.24%. The higher deficit and higher debt due raise the refinancing need, while the higher growth lowers it. The net effect is an increase in the refinancing need, moving the country toward, into or through the fragile band.
+
+### [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd)
+
+The value is `high`. The [European Commission](../institutions/european-commission.qmd) Debt Sustainability Monitor (February 2026) classifies Austria at high medium-term fiscal sustainability risk, driven by the debt ratio being projected to pass the 90% of GDP threshold in the next 10 years at unchanged policies [Debt Sustainability Monitor, February 2026, p. 10](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=10 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}. This is the latest decision published by November 2026. This field does not affect the model output but is part of the backstop eligibility calculation.
+
+## Institutions Assessment
+
+### [Haircut in default](../parameters/haircut-in-default.qmd)
+
+The default value for haircut in default is 46.60% of face value, the mean net-present-value haircut over all default spells in the Cruces and Trebesch database [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Check 1 looks for evidence that a restructuring can reach only part of the debt; the Debt Sustainability Monitor notes that 65.3% of total debt was held by non-residents in 2024, which may be beyond the reach of domestic legislation [Debt Sustainability Monitor, February 2026, p. 74](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=74 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}. Check 2 looks for past restructurings that do not resemble the country's situation; Austria has no recent default precedents. However, the sources do not report a specific haircut for Austria or a restructurable share that differs from the default's basis. The assessment therefore keeps the default of 46.60%. A higher haircut lowers both edges of the fragile band.
+
+### [Captive stock](../parameters/captive-stock.qmd)
+
+The default value for measured captive stock is 0.82% of GDP, calculated by Scheuch and Stomper (2026) as the captive share of gross debt times debt due within one year divided by (1 + projected nominal growth) [SovMoS Defaults](../document-types/sovmos-defaults.qmd). The measured captive stock is never changed; its team value equals its default. The default value for captive stock used, k, is 0.00% of GDP. Check looks for evidence that a holder repurchases at maturity without regard to price; the Debt Sustainability Monitor notes that the Eurosystem's asset purchase programmes are running off, and its holdings must be refinanced in the market [Debt Sustainability Monitor, February 2026, p. 24](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=24 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}. The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) document provides a more recent calculation of 0.82% based on September 2026 data, which supersedes the previous default of 2.50% [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}. The assessment therefore adopts the new default for measured captive stock of 0.82% and keeps the default for k of 0.00%. Captive demand shields part of the borrowing from the market's mood: a larger k raises both edges of the fragile band and narrows it.
+
+### [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd)
+
+The value is `on track`. The [European Commission](../institutions/european-commission.qmd) issued a positive preliminary assessment of Austria’s fifth payment request under the Recovery and Resilience Facility on 29 September 2026, confirming the satisfactory fulfilment of 18 milestones and targets [Recovery Plan Payment Assessment Austria, September 2026, p. 1](https://reforms-investments.ec.europa.eu/document/download/8fa59fe4-3b37-42f9-a2e9-8d410201570b_en?filename=C_2026_6981_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf#page=1 "Commission preliminary assessment of payment request 5 of Austria under the Recovery and Resilience Facility (executive summary only: the pages before the table of contents)"){.source}. This is the latest decision published by November 2026. This field does not affect the model output but is part of the backstop eligibility calculation.
+
+### Backstop eligibility
+
+The backstop eligibility is `watch`. The four backstop fields are: `EDP with effective action` (field 1), `no EIP` (field 2), `high` (field 3), and `on track` (field 4). According to the workbook rule, eligibility is `ineligible` if field 1 is `EDP failed to act` or field 2 is `EIP failed to act`; otherwise `eligible` if field 3 is `low` or `medium` and field 4 is `on track`; otherwise `watch`. Since field 3 is `high`, the eligibility is `watch`.
+
+## Sources
+
+::: {.table-scroll}
+
+| Input | Source and series code | Edition or reference date | Where found |
+| --- | --- | --- | --- |
+| Mean log real growth | IMF WEO `NGDP_RPCH` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Volatility of log nominal growth | IMF WEO `NGDP` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Domestic inflation | IMF WEO `PCPIPCH` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Projected nominal growth to the target year | IMF WEO `NGDP` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Maximum primary surplus | Cross-country median | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Planned primary surplus | IMF WEO `GGXONLB_NGDP` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| General-government deficit | IMF WEO `GGXCNL_NGDP` | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Debt due within one year | ECB government finance statistics | November 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Haircut in default | Cruces and Trebesch database | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Measured captive stock | ECB/Eurostat data | October 2026 | [SovMoS Defaults](../document-types/sovmos-defaults.qmd) |
+| Backstop field 1 | Council of the EU Recommendation | July 2025 | [Draft Budgetary Plan Opinion Austria, July 2026, p. 4](https://economy-finance.ec.europa.eu/document/download/7b7103ce-ed77-4241-ba11-bfa031fe3826_en?filename=C_2026_4760_1_EN_ACT_part1_v2.pdf#page=4 "Commission opinion on the 2027 draft budgetary plan of Austria"){.source} |
+| Backstop field 2 | European Commission, Country Report | June 2026 | [Country Report Austria, June 2026, p. 24](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=24 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source} |
+| Backstop field 3 | European Commission, Debt Sustainability Monitor | February 2026 | [Debt Sustainability Monitor, February 2026, p. 10](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=10 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source} |
+| Backstop field 4 | European Commission, Recovery Plan Payment Assessment | September 2026 | [Recovery Plan Payment Assessment Austria, September 2026, p. 1](https://reforms-investments.ec.europa.eu/document/download/8fa59fe4-3b37-42f9-a2e9-8d410201570b_en?filename=C_2026_6981_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf#page=1 "Commission preliminary assessment of payment request 5 of Austria under the Recovery and Resilience Facility (executive summary only: the pages before the table of contents)"){.source} |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+The SovMoS defaults are computed from the data of Scheuch and Stomper (2026); see the paper for their construction and sources.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

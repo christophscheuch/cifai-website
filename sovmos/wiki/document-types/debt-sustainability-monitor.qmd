@@ -1,0 +1,48 @@
+---
+title: "Debt Sustainability Monitor"
+summary: "The European Commission publishes the Debt Sustainability Monitor once a year to assess fiscal sustainability risks in European Union Member States. It provides country-specific analyses of short-, medium-, and …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Document Types](index.qmd)]{.wiki-trail}
+
+## Overview
+
+The [European Commission](../institutions/european-commission.qmd) publishes the Debt Sustainability Monitor once a year to assess fiscal sustainability risks in European Union Member States. It provides country-specific analyses of short-, medium-, and long-term risks based on the Commission's autumn forecast and the Ageing Report. This card draws on four parts of the 2025 Debt Sustainability Monitor, published in February 2026, covering course countries including [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), and [Spain](../countries/spain.qmd).
+
+## Use in SovMoS
+
+The document type sets the value for [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd) using its overall medium-term risk category. It also provides alternative projections for [Debt due within one year](../parameters/debt-due-within-one-year.qmd) through its estimates of gross financing needs and debt trajectories.
+
+## License and Attribution
+
+The document is licensed under CC BY 4.0 (European Commission). Reuse is allowed for any purpose if the source is credited and changes are indicated. Credit: © European Union, 2026, with a link to the document.
+
+## Methods
+
+- The medium-term risk classification is based on deterministic debt projections (baseline and alternative scenarios) and stochastic projections. The baseline assumes no fiscal policy change from 2027 onwards. Risk categories (low, medium, high) are assigned based on debt levels in 2036, debt trajectories, and fiscal consolidation space. [Debt Sustainability Monitor, February 2026, p. 28](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=28 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- The long-term risk classification relies on two indicators: S2 (debt-stabilisation indicator) and S1 (debt-reduction indicator). S2 measures the fiscal adjustment needed in 2027 to stabilise debt over the long term. S1 measures the adjustment needed to bring debt to 60% of GDP by 2070. [Debt Sustainability Monitor, February 2026, p. 58](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=58 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- Gross financing needs are calculated as the sum of the budget deficit, redemption of main debt instruments (securities and loan principal repayments), and stock-flow adjustments. [Debt Sustainability Monitor, February 2026, p. 22](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=22 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- The stochastic debt projections use a variance-covariance matrix approach calibrated to country-specific conditions. The 2025 Debt Sustainability Monitor introduces refinements to account for shock persistence and non-Gaussian distributions. [Debt Sustainability Monitor, February 2026, p. 51](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=51 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+
+## Documents
+
+::: {.table-scroll}
+
+| Document | Country | Publication Date | Main Topics |
+| --- | --- | --- | --- |
+| [Debt Sustainability Monitor, February 2026](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source} | [Austria](../countries/austria.qmd), [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-02-12 | Fiscal sustainability risks, debt projections, gross financing needs, S1 and S2 indicators |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::

@@ -1,0 +1,69 @@
+---
+title: "Haircut in default"
+summary: "The parameter Haircut in default (h) measures the loss in net present value that creditors would suffer if the state defaulted and restructured its debt. The workbook row is Haircut in default. The unit is percent of …"
+date-modified: 2026-12-12
+---
+
+::: {#content .wiki-page}
+::: wrap
+
+[[SovMoS wiki](../index.qmd) / [Parameters](index.qmd)]{.wiki-trail}
+
+## In SovMoS
+
+The parameter `[Haircut in default](../parameters/haircut-in-default.qmd)` (h) measures the loss in net present value that creditors would suffer if the state defaulted and restructured its debt. The workbook row is `Haircut in default`. The unit is percent of face value. Team values must lie between 37% and 65%. The default is 46.6%, which is the mean net-present-value haircut over all default spells in the Cruces and Trebesch database, common to all countries. A higher haircut lowers both edges of the fragile band. The lower edge, where trouble can begin, is the one that matters.
+
+## The Check Before the Choice
+
+Check 1: a restructuring can reach only part of the debt. Bonds under foreign law are beyond the reach of the state's own legislation, and some official holders have been spared in practice. A given debt relief must then come out of the restructurable part alone: the haircut on that part is the total relief divided by its share of the debt, so the larger the protected part, the deeper the cut on the rest. Evidence: the share of debt under domestic law; collective action clauses; the shares held by official lenders and the Eurosystem.
+
+Check 2: the past restructurings in the average may not resemble the country's situation. The alternative to check is the Greek restructuring of 2012, with a haircut of about 65%; the country's own precedents.
+
+## Methods by Document Type
+
+### [SovMoS Defaults](../document-types/sovmos-defaults.qmd)
+
+- The `[SovMoS Defaults](../document-types/sovmos-defaults.qmd)` documents for `[Austria](../countries/austria.qmd)`, `[Cyprus](../countries/cyprus.qmd)`, `[Greece](../countries/greece.qmd)`, `[Ireland](../countries/ireland.qmd)`, `[Italy](../countries/italy.qmd)`, `[Portugal](../countries/portugal.qmd)`, and `[Spain](../countries/spain.qmd)` set the default value to 46.6% of face value. This value is the mean net-present-value haircut over all default spells in the database of Cruces and Trebesch, applied as a constant for all countries. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+
+### [Country Report](../document-types/country-report.qmd)
+
+- The report does not provide specific information on the haircut in default. However, it mentions that Italy’s debt is largely held by domestic banks and the Eurosystem, which could affect the haircut in a restructuring scenario. [Country Report Italy, June 2026, p. 5, 74](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=5 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- The report does not provide specific data on debt restructuring or haircuts. [Country Report Italy, June 2026, p. 5, 74](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=5 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+
+### [Economic Survey](../document-types/economic-survey.qmd)
+
+- The survey does not provide specific information on haircuts in default. However, it notes that Greece’s sovereign debt is dominated by loans from official institutions, which may have different restructuring terms. [OECD Economic Survey Greece, December 2024, p. 32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=32 "OECD Economic Surveys: Greece 2024"){.source}
+
+## Institutions and Data Sources
+
+- **[European Commission](../institutions/european-commission.qmd)**: The `[European Commission](../institutions/european-commission.qmd)` issues `[Country Report](../document-types/country-report.qmd)`s that may discuss the composition of debt holders, such as domestic banks and the Eurosystem, which are relevant for assessing the restructurable part of the debt. [Country Report Italy, June 2026, p. 5, 74](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=5 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- **[OECD](../institutions/oecd.qmd)**: The `[OECD](../institutions/oecd.qmd)` publishes `[Economic Survey](../document-types/economic-survey.qmd)`s that may note the dominance of official lenders in a country's debt structure, which is relevant for restructuring terms. [OECD Economic Survey Greece, December 2024, p. 32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=32 "OECD Economic Surveys: Greece 2024"){.source}
+
+## Country Overview
+
+::: {.table-scroll}
+
+| Country | Default (as-of month) | Alternatives reported | Source |
+| --- | --- | --- | --- |
+| [Austria](../countries/austria.qmd) | 46.6% (November 2026) | No specific value reported. | [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Cyprus](../countries/cyprus.qmd) | 46.6% (November 2026) | No specific value reported. | [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Greece](../countries/greece.qmd) | 46.6% (November 2026) | No specific value reported; debt dominated by official institutions with different restructuring terms. | [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [OECD Economic Survey Greece, December 2024, p. 32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=32 "OECD Economic Surveys: Greece 2024"){.source} |
+| [Ireland](../countries/ireland.qmd) | 46.6% (November 2026) | No specific value reported. | [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Italy](../countries/italy.qmd) | 46.6% (November 2026) | No specific value reported; debt largely held by domestic banks and the Eurosystem, which could affect the haircut. | [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [Country Report Italy, June 2026, p. 5, 74](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=5 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source} |
+| [Portugal](../countries/portugal.qmd) | 46.6% (November 2026) | No specific value reported. | [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Spain](../countries/spain.qmd) | 46.6% (November 2026) | No specific value reported. | [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+
+:::
+
+## Sources and Licenses
+
+Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
+
+Contains material adapted from OECD Economic Surveys, © OECD, licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
+
+The SovMoS defaults are computed from the data of Scheuch and Stomper (2026); see the paper for their construction and sources.
+
+This page and the summaries of the source documents it is based on were generated by the language model Qwen3.6-27B-FP8.
+
+:::
+:::
