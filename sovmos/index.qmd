@@ -10,11 +10,15 @@ description: "Assessing euro-area countries' access to bond markets in the SovMo
 ::: cover-grid
 # [SovMoS]{.initials} [**Sovereign Margin`<br>`{=html} of Safety**.]{.fullname}
 
-![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+![](../assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
 :::
 
 ::: cover-foot
-[Back to home](index.qmd){.back-link}
+::: cover-actions
+[Open the dashboard](dashboard/index.html){.back-link}
+[Read the wiki](wiki/index.qmd){.back-link}
+[Back to home](../index.qmd){.back-link}
+:::
 :::
 :::
 :::

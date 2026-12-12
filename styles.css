@@ -99,7 +99,8 @@ h1 { font-weight: 500; }
 .method .reading { color: #d6d6d6; max-width: 39em; }
 
 /* Pandoc wraps the cover image and scroll link in paragraphs. */
-.cover-grid > p, .cover-foot > p { margin: 0; }
+.cover-grid > p, .cover-foot > p, .cover-actions > p { margin: 0; }
+.cover-actions, .cover-actions > p { display: flex; flex-wrap: wrap; gap: .75rem; }
 
 /* Back link and read more styles */
 .back-link {

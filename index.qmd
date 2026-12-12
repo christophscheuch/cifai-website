@@ -41,7 +41,7 @@ In SovMoS, teams of students assess euro-area countries' access to the bond mark
 :::
 
 ::: reading
-[Learn more about SovMoS](sovmos.qmd){.read-more}
+[Learn more about SovMoS](sovmos/index.qmd){.read-more}
 :::
 :::
 

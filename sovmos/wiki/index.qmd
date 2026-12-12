@@ -6,7 +6,7 @@ description: "Machine-generated country assessments and evidence for the SovMoS 
 ::: {#content .wiki-page}
 ::: wrap
 
-[[SovMoS](../../sovmos.qmd)]{.wiki-trail}
+[[SovMoS](../index.qmd)]{.wiki-trail}
 
 The wiki collects evidence from official surveillance reports, forecasts, and economic surveys for the parameters of the SovMoS workbook. For each course country it offers an assessment as a country team would write it: for every parameter, how the default is calculated (Scheuch and Stomper 2026), whether the reports warrant a departure, and the value it stands behind, with a link to the document and page. Check every citation before you rely on it.
 
