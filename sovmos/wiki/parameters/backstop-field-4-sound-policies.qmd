@@ -11,7 +11,7 @@ date-modified: 2026-12-11
 
 ## In SovMoS
 
-The workbook row `[Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd)` records whether a country is `on track` or `not on track` with sound policies. The options are `on track` and `not on track`. The source is the Commission's payment assessments under the Recovery and Resilience Facility, the European Semester assessments of the fiscal country-specific recommendations, and the Commission's opinion on the draft budgetary plan. This field is one of the four inputs to `Backstop eligibility`. It does not move the edges of the fragile band or the refinancing need.
+The workbook row [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd) records whether a country is `on track` or `not on track` with sound policies. The options are `on track` and `not on track`. The source is the Commission's payment assessments under the Recovery and Resilience Facility, the European Semester assessments of the fiscal country-specific recommendations, and the Commission's opinion on the draft budgetary plan. This field is one of the four inputs to Backstop eligibility. It does not move the edges of the fragile band or the refinancing need.
 
 ## The Check Before the Choice
 

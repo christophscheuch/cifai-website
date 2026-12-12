@@ -11,7 +11,7 @@ date-modified: 2026-12-11
 
 ## In SovMoS
 
-The parameter `[Domestic inflation](../parameters/domestic-inflation.qmd)` (π^d, % per year) measures the expected inflation rate within the country. The default is the mean World Economic Outlook consumer-price inflation forecast over the five years from the target year on (2027–2031), from IMF WEO `PCPIPCH`. This serves as an approximation to the GDP deflator. Only the gap to euro-area inflation matters: domestic inflation above the euro area's raises nominal revenue without raising the safe rate. Higher domestic inflation relative to the euro area raises capacity and both edges of the fragile band.
+The parameter [Domestic inflation](../parameters/domestic-inflation.qmd) (π^d, % per year) measures the expected inflation rate within the country. The default is the mean World Economic Outlook consumer-price inflation forecast over the five years from the target year on (2027–2031), from IMF WEO `PCPIPCH`. This serves as an approximation to the GDP deflator. Only the gap to euro-area inflation matters: domestic inflation above the euro area's raises nominal revenue without raising the safe rate. Higher domestic inflation relative to the euro area raises capacity and both edges of the fragile band.
 
 ## The Check Before the Choice
 
